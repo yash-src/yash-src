@@ -45,7 +45,7 @@ Git, GitHub, Vercel, Claude Code, Figma, Fusion
 ## 🔗 Connect with Me
 <p align="center">
   <a href="https://github.com/Yash99-creator" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://yashthumbnails.vercel.app/" target="_blank"><img src="https://github.com/Yash99-creator.png" alt="Portfolio" width="36" height="36" /></a>
+  <a href="https://yashthumbnails.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="36" height="36" /></a>
-  <a href="mailto:you@example.com" target="_blank"><img src="https://github.com/user-attachments/assets/b3cfbd8b-1713-49dc-b128-424662cfb503" alt="Gmail" width="36" height="36" /></a>
+  <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="36" height="36" /></a>
 </p>
