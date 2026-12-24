@@ -2,33 +2,45 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- `whoami` → **Yash Verma** · B.Tech CSE @ NIET · building web apps, UI/UX systems & **yashthumbnails**
-- `focus` → TypeScript, Python & Java on the outside; dark-luxury interfaces and high-CTR visuals on the inside
-- `live` → [yashthumbnails.vercel.app](https://yashthumbnails.vercel.app/)
+## `> whoami` · About
 
-## 🛠️ Languages & Tools
+I'm an undergraduate at GLA University, Noida. I build web apps, UI/UX systems, and developer tools while running **yashthumbnails** on the side. I enjoy working at the intersection of clean engineering and sharp visual design—moving between TypeScript, Python, and Java to dark-luxury interfaces and high-CTR YouTube visuals.
 
-> ## Core Stack
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="44" height="44" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="44" height="44" />
+## `> ls stack` · Tech stack
+
+### `Languages`
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,ts,js&theme=dark" alt="Python, Java, TypeScript, JavaScript" />
+  </a>
 </p>
+Python, Java, JavaScript/TypeScript
 
-> ## Design, Data & Workflow
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-icon.svg" alt="Figma" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="44" height="44" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="44" height="44" />
+### `Frontend`
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="React, Next.js, Tailwind CSS" />
+  </a>
 </p>
+React, Next.js, Tailwind CSS
+
+### `Backend & Data`
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,postgres,mongodb&theme=dark" alt="Node.js, PostgreSQL, MongoDB" />
+  </a>
+</p>
+Node.js, PostgreSQL, MongoDB
+
+### `Tools & Infrastructure`
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,vercel,figma&theme=dark" alt="Git, GitHub, Vercel, Figma" />
+  </a>
+  <img src="https://img.shields.io/badge/Claude%20Code-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" height="44" />
+  <img src="https://img.shields.io/badge/Autodesk%20Fusion-111827?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion" height="44" />
+</p>
+Git, GitHub, Vercel, Claude Code, Figma, Fusion
 
 ## 🔗 Connect with Me
 <p align="center">
