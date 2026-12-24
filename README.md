@@ -5,20 +5,9 @@
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Streak
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yash-src"><img src="https://www.gitskins.com/api/section/stats?username=yash-src&theme=github-dark&mode=dark" alt="yash-src's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=yash-src&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yash-src's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yash-src&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yash-src&theme=github-dark&mode=dark" alt="Yash Verma's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yash-src&theme=github-dark&mode=dark" alt="yash-src's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=yash-src&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yash-src's GitHub Streak" />
 </p>
 
 ## 🛠️ Languages & Tools
@@ -44,14 +33,4 @@
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=yash-src&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=yash-src&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=yash-src&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Yash Verma · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yash-src">GitSkins</a></sub></p>
+<p align="center"><sub>Yash Verma · <a href="https://github.com/yash-src">GitHub</a></sub></p>
